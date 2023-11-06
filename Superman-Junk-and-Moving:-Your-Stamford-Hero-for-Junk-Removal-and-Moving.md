@@ -1,5 +1,5 @@
 
-### In the bustling city of Stamford, CT, where change is the only constant, a local hero emerges to simplify your life. your go-to partner for a cleaner and more organized living space. Superman Junk and Moving our [**Local movers in Stamford CT**](https://goo.gl/maps/RnW1SRYzwohtTMrf8), they've redefined the way we think about moving and decluttering.
+In the bustling city of Stamford, CT, where change is the only constant, a local hero emerges to simplify your life. your go-to partner for a cleaner and more organized living space. Superman Junk and Moving our [**Local movers in Stamford CT**](https://goo.gl/maps/RnW1SRYzwohtTMrf8), they've redefined the way we think about moving and decluttering.
 
 ## Our Services
 •	Moving service
